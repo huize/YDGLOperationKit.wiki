@@ -1,4 +1,4 @@
-# Welcome to the YDGLOperationKit wiki!
+# Welcome to the YDGLOperationKit
 
 ## Project Goals
 1. make GPU-based image process easier than GPUImage.
